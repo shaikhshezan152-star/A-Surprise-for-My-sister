@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Special Surprise! 🤍</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;700&display=swap');
+      body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #fce4ec, #e1d5e7);
+      }
+      .font-pacifico {
+        font-family: 'Pacifico', cursive;
+      }
+      @keyframes float {
+        0% {
+          transform: translateY(0) rotate(0deg);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(-120vh) rotate(720deg);
+          opacity: 0;
+        }
+      }
+      .animate-float {
+        animation: float linear infinite;
+      }
+       @keyframes sparkle-pulse {
+        0%, 100% {
+          opacity: 0.8;
+          transform: scale(0.95);
+          text-shadow: 0 0 10px #fff, 0 0 20px #ff80ab, 0 0 30px #ff80ab;
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.05);
+          text-shadow: 0 0 20px #fff, 0 0 30px #ff80ab, 0 0 40px #ff80ab;
+        }
+      }
+      .animate-sparkle-pulse {
+        animation: sparkle-pulse 2s ease-in-out infinite;
+      }
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fade-in-up {
+        animation: fadeInUp 0.8s ease-out forwards;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <audio id="background-music" loop>
+      <source src="https://cdn.pixabay.com/audio/2022/02/14/audio_3619b1625f.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
